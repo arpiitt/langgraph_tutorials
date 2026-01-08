@@ -2,8 +2,6 @@
 
 Welcome! This repository contains tutorial code for learning **LangGraph**, a library for building stateful, multi-actor applications with LLMs.
 
-The code has been updated with detailed, "humanised" comments to help beginners understand the core concepts like **Nodes**, **Edges**, **State**, and **Checkpointers**.
-
 ## 🚀 Getting Started
 
 Follow these steps to set up your environment and run the examples.
